@@ -1,0 +1,18 @@
+.new-release-container {
+  padding: 40px 4%; 
+  background-color: #192026;
+  color: white;
+  width: 100%;
+}
+
+.section-title {
+  font-size: 28px;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+.anime-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 30px;
+}
